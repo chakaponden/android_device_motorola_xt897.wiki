@@ -5,7 +5,7 @@ The user altitude feature is designed to track current user altitude to determin
 ### + Advantages
 * accurate
 ### - Disadvantages
-does not work if you have roof/impediment above you
+* does not work if you have roof/impediment above you
 * slow, because GPS sensor must get at least 10 satellites - it takes time
 * high battery drain
 
