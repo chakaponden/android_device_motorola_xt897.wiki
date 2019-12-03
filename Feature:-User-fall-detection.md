@@ -3,10 +3,10 @@ The user fall detection feature is designed to track current user three-dimensio
 The methods which can be used to detect user fall are listed below.
 
 # Hardware sensor
-| Sensor  | Advantages | Disadvantages |
-| ------- | ---------- |-------------- |
-| **_phone accelerometer_** | <ul><li>scalability, mostly all the Android phones have accelerometer</li><li>no specific hardware required</li></ul> | <ul><li>does not work if phone is not in you pocket/hand</li></ul> |
-| _**smartwatch accelerometer**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> |
+| Sensor  | Advantages | Disadvantages | Details |
+| ------- | ---------- |-------------- | ------- |
+| **_phone accelerometer_** | <ul><li>scalability, mostly all the Android phones have accelerometer</li><li>no specific hardware required</li></ul> | <ul><li>does not work if phone is not in you pocket/hand</li></ul> | onSensorChanged() with SensorListener |
+| _**smartwatch accelerometer**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> |  |
 
 Software methods are the same for both of the hardware sensors.
 
