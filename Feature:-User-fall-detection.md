@@ -2,8 +2,16 @@ The user fall detection feature is designed to track current user three-dimensio
 
 The methods which can be used to detect user fall are listed below.
 
-# With internet connection
-| Method  | Advantages | Disadvantages |
+# Hardware sensor
+| Sensor  | Advantages | Disadvantages |
 | ------- | ---------- |-------------- |
 | **_phone accelerometer_** | <ul><li>scalability, mostly all the Android phones have accelerometer</li><li>no specific hardware required</li></ul> | <ul><li>does not work if phone is not in you pocket/hand</li></ul> |
 | _**smartwatch accelerometer**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> |
+
+Software methods are the same for both of the hardware sensors.
+
+# Software method
+| Method  | Details | Sources |
+| ------- | ---------- |-------------- |
+| **_simple algorithm_** | <ul><li>if vector sum of x,y,z <= 3 m/s than detect a free fall</li></ul> | <ul><li>[Detection of falls using accelerometers and mobile phone technology](https://academic.oup.com/ageing/article/40/6/690/46456)</li></ul> |
+| _**machine learning**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> |
