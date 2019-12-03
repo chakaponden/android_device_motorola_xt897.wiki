@@ -13,5 +13,5 @@ Software methods are the same for both of the hardware sensors.
 # Software method
 | Method  | Details | Sources |
 | ------- | ---------- |-------------- |
-| **_simple algorithm_** | <ul><li>if vector sum of x,y,z <= 3 m/s than detect a free fall</li>![](https://i.imgur.com/oUyU6c2.png)<li>![](https://i.imgur.com/hGXREUf.png)</li></ul> | <ul><li>[Detection of falls using accelerometers and mobile phone technology](https://academic.oup.com/ageing/article/40/6/690/46456)</li></ul> |
-| _**machine learning**_ | <ul><li>collect accelerometer datasets with the different physical activity and build your own model</li><li></li></ul> | <ul><li>[Detecting Falls Using Accelerometers by Adaptive Thresholds in Mobile Devices](http://www.jcomputers.us/vol9/jcp0907-07.pdf)</li></ul> |
+| **_simple algorithm_** | <ul><li>if vector sum of x,y,z <= 3 m/s than detect a free fall</li><li>![](https://i.imgur.com/hGXREUf.png)</li></ul> | <ul><li>[Detection of falls using accelerometers and mobile phone technology](https://academic.oup.com/ageing/article/40/6/690/46456)</li></ul> |
+| _**machine learning**_ | <ul><li>collect accelerometer datasets with the different physical activity and build your own model</li><li>![](https://i.imgur.com/oUyU6c2.png)</li></ul> | <ul><li>[Detecting Falls Using Accelerometers by Adaptive Thresholds in Mobile Devices](http://www.jcomputers.us/vol9/jcp0907-07.pdf)</li></ul> |
