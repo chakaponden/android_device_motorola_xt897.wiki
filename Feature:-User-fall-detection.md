@@ -17,6 +17,7 @@ Software methods are the same for both of the hardware sensors.
 | _**machine learning**_ | <ul><li>collect accelerometer datasets with the different physical activity and build your own model</li><li>![](https://i.imgur.com/HhxiPSJ.png)</li><li>![](https://i.imgur.com/lPL5Xf7.png)</li></ul> | <ul><li>[Detecting Falls Using Accelerometers by Adaptive Thresholds in Mobile Devices](http://www.jcomputers.us/vol9/jcp0907-07.pdf)</li></ul> |
 
 Additional references:
-[Automatic Fall Detection using Smartphone Acceleration Sensor](https://thesai.org/Downloads/Volume7No12/Paper_16-Automatic_Fall_Detection_using_Smartphone_Acceleration_Sensor.pdf)
 
-[Analysis of Android Device-Based Solutions for Fall Detection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4570297/)
+* [Automatic Fall Detection using Smartphone Acceleration Sensor](https://thesai.org/Downloads/Volume7No12/Paper_16-Automatic_Fall_Detection_using_Smartphone_Acceleration_Sensor.pdf)
+
+* [Analysis of Android Device-Based Solutions for Fall Detection](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4570297/)
