@@ -1,5 +1,7 @@
 The user altitude feature is designed to track current user altitude to determine the exact location when user can be on the different floors of the building.
 
+The methods which can be used to determine user altitude are listed below.
+
 # With no internet connection
 | Method  | Advantages | Disadvantages |
 | ------- | ---------- |-------------- |
