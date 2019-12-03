@@ -14,4 +14,4 @@ Software methods are the same for both of the hardware sensors.
 | Method  | Details | Sources |
 | ------- | ---------- |-------------- |
 | **_simple algorithm_** | <ul><li>if vector sum of x,y,z <= 3 m/s than detect a free fall</li></ul> | <ul><li>[Detection of falls using accelerometers and mobile phone technology](https://academic.oup.com/ageing/article/40/6/690/46456)</li></ul> |
-| _**machine learning**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> |
+| _**machine learning**_ | <ul><li>collect accelerometer datasets with the different physical activity and build your own model</li></ul> | <ul><li>[Detecting Falls Using Accelerometers by Adaptive Thresholds in Mobile Devices](http://www.jcomputers.us/vol9/jcp0907-07.pdf)</li></ul> |
