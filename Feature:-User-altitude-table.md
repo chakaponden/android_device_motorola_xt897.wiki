@@ -11,5 +11,5 @@ The user altitude feature is designed to track current user altitude to determin
 # With internet connection
 | Method  | Advantages | Disadvantages |
 | ------- | ---------- |-------------- |
-| **_GMS location provider_** | <ul><li>scalability, mostly all the Android phones have integrated GMS</li><li>fast implementation, due to GMS and AOSP services usage</li><li>no specific hardware required</li></ul> | <ul><li>accurate only when you are on the ground</li><li>does not work if you are at the floor in the building</li></ul> |
+| **_GMS location provider_** | <ul><li>scalability, mostly all the Android phones have integrated GMS</li><li>fast implementation, due to GMS and AOSP services usage</li><li>no specific hardware required</li></ul> | <ul><li>accurate only when you are on the ground</li><li>does not work if you are on a floor in the building</li></ul> |
 | _**phone barometric sensor**_ | <ul><li>scalability, mostly all the Android phones have a barometric sensor and integrated GMS</li><li>fast implementation, due to GMS and AOSP services usage</li></ul> | <ul><li>one-time internet connection is required to calibrate barometric sensor (one per weather change)</li><li>accuracy depends on the weather changes, but mostly 98% of hardware altimeter sensor values</li></ul> |
