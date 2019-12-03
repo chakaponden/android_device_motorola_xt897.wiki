@@ -1,6 +1,6 @@
 The user altitude feature is designed to track current user altitude to determine the exact location when user can be on the different floors of the building.
 
-# Without internet connection
+# No internet connection
 | Method  | Advantages | Disadvantages |
 | ------- | ---------- |-------------- |
 | **_phone GPS sensor_** | <ul><li>accurate</li></ul> | <ul><li>doesn't work if you have roof/impediment above you</li><li>slow, takes time for GPS sensor to catch at least 10 satellites</li><li>high battery drain</li></ul> |
