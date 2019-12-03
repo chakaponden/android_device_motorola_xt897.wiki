@@ -11,7 +11,7 @@ The user altitude feature is designed to track current user altitude to determin
 
 ## using smartwatch altimeter
 ### + Advantages
-accurate
+* accurate
 * fast integration, because already implemented in smartwatch by vendor
 * low battery drain
 ### - Disadvantages
