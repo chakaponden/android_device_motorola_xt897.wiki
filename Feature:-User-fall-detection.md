@@ -6,7 +6,7 @@ The methods which can be used to detect user fall are listed below.
 | Sensor  | Advantages | Disadvantages | Details |
 | ------- | ---------- |-------------- | ------- |
 | **_phone accelerometer_** | <ul><li>scalability, mostly all the Android phones have accelerometer</li><li>no specific hardware required</li></ul> | <ul><li>does not work if phone is not in you pocket/hand</li></ul> | override [onSensorChanged()](https://developer.android.com/reference/android/hardware/SensorEventListener.html#onSensorChanged(android.hardware.SensorEvent)) like in the [example](https://stackoverflow.com/questions/33705240/android-detect-phone-fall-using-accelerometer) |
-| _**smartwatch accelerometer**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> | vendor specific, request accelerometer data from device |
+| _**smartwatch accelerometer**_ | <ul><li>accurate</li></ul> | <ul><li>vendor specific, smartwatch has to have accelerometer</li><li>proprietary API can be an impediment</li></ul> | vendor specific, request accelerometer data from smartwatch |
 
 Software methods are the same for both of the hardware sensors.
 
