@@ -42,4 +42,4 @@ accurate
 * fast implementation, due to GMS and AOSP services usage
 ### - Disadvantages
 * one-time internet connection is required to calibrate barometric sensor (one per weather change)
-* accuracy depends on the weather changes, but mostly 99% of hardware altimeter sensor values
+* accuracy depends on the weather changes, but mostly 98% of hardware altimeter sensor values
